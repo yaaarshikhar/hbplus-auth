@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "HB+ Portal",
+    "slug": "hpplus-auth",
+    "scheme": "hpplusauth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "fit.hbplus.auth"
+    },
+    "android": {
+      "package": "fit.hbplus.auth",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F6F8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
